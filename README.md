@@ -1,0 +1,1 @@
+Using RabbitMQ and the pika API in Python to pull data from queues and send messages to two separate machines for Software Engineering at Mizzou with JimR.
